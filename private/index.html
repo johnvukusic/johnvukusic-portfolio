@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Private — John Vukusic</title>
+  <meta name="description" content="Private access gate (lightweight). Not secure—intended for convenience only." />
+  <link rel="icon" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=DM+Mono&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <nav class="site-nav" aria-label="Primary">
+    <a class="nav-logo" href="/">John Vukusic</a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/case-studies/">Work</a></li>
+      <li><a href="/leadership/">Leadership</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="/cv/">CV</a>
+  </nav>
+
+  <main id="content">
+    <div class="container">
+      <header class="hero">
+        <div class="hero-eyebrow">Private</div>
+        <h1>Private access — <em>lightweight gate</em>.</h1>
+        <p class="hero-sub">
+          This gate is not true security (static sites can’t securely protect files). It’s a convenience layer for sharing.
+        </p>
+      </header>
+
+      <section class="section reveal" data-private-gate>
+        <div class="card">
+          <p class="card-kicker">Enter password</p>
+          <h2 class="card-title">Access private view</h2>
+          <p class="card-body">Password: <span style="font-family:'DM Mono',monospace;">changeme</span></p>
+          <form>
+            <label class="meta-label" for="pw">Password</label><br/>
+            <input id="pw" type="password" class="search" placeholder="Enter password" autocomplete="current-password" />
+            <div class="btn-row">
+              <button class="btn primary" type="submit"><strong>Unlock</strong></button>
+              <a class="btn" href="/case-studies/">Back to Work</a>
+            </div>
+            <p class="small" data-error style="margin-top:10px;"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section reveal" data-private-content hidden>
+        <div class="section-label">Unlocked</div>
+        <h2 class="section-title">Private links</h2>
+        <div class="section-body">
+          <ul>
+            <li><a href="/case-studies/bny-transformation/">BNY Platform Transformation</a></li>
+            <li><a href="/case-studies/bny-universum/">BNY Universum Design System</a></li>
+            <li><a href="/case-studies/ibm-commerce/">IBM Commerce Modernization</a></li>
+            <li><a href="/case-studies/jpmorgan-client-exchange/">JPMorgan Client Exchange</a></li>
+            <li><a href="/case-studies/amplify-platform/">Amplify Platform</a></li>
+            <li><a href="/case-studies/amplify-v7/">Amplify Design System v7</a></li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn" href="/case-studies/">All case studies</a>
+            <a class="btn" href="/contact/">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <p class="footer-tagline">Share responsibly. Redact what must be redacted.</p>
+          <ul class="footer-links">
+            <li><a href="/case-studies/">Work</a></li>
+            <li><a href="/cv/">CV</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>
